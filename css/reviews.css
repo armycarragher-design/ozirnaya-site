@@ -1,0 +1,18 @@
+.reviews-page {
+  padding: clamp(36px, 6vw, 72px) 0;
+}
+
+.reviews-widget {
+  max-width: 760px;
+  margin: 24px auto 0;
+  padding: clamp(20px, 4vw, 32px);
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.reviews-message {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
